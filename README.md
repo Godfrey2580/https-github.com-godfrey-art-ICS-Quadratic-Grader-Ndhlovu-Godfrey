@@ -1,1 +1,1 @@
-# ICS-Quadratic-Grader-Chilanga-McNaldo
+# ICS-Quadratic-Grader-ndhlovu-godfrey
